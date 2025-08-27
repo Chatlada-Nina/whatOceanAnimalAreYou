@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Barriecito&display=swap');
+@import "tailwindcss";
+
+
+.perspective {
+    perspective: 1000px;
+}
+
+.backface-hidden {
+    backface-visibility: hidden;
+}
+
+.font-barrie {
+    font-family: "Barriecito", cursive;
+}
