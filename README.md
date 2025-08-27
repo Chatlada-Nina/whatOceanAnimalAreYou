@@ -1,12 +1,32 @@
-# React + Vite
+# 🌊 What Ocean Animal Are You?
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<img src="./public/images/0.png" alt="main image" width="50%">
 
-Currently, two official plugins are available:
+A fun interactive React app that displays **12 ocean animal cards**, one for each birth month.  
+Click a card to flip it over and reveal the **details and traits** of your ocean animal!
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## Expanding the ESLint configuration
+## ✨ Features
+- 12 unique month cards, designed with **Canva**
+- Smooth flip animation for card interactions
+- Fully responsive design using **TailwindCSS**
+- Built with **React + Vite** for speed and simplicity
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠 Tech Stack
+- **React** (with Vite)
+- **TailwindCSS**
+- **HTML / CSS / JavaScript**
+
+---
+
+## 💡 Author
+Developed by **Chatlada-Nina**
+
+All card designs were created by me using **Canva**
+
+Feedback and contributions are welcome!
+
+
