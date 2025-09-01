@@ -4,18 +4,18 @@ import arrowIcon from './assets/arrow.svg'
 
 
 const months = [
-  { name: 'January', image: '/images/1.png'},
-  { name: 'February', image: '/images/2.png'},
-  { name: 'March', image: '/images/3.png'},
-  { name: 'April', image: '/images/4.png'},
-  { name: 'May', image: '/images/5.png'},
-  { name: 'June', image: '/images/6.png'},
-  { name: 'July', image: '/images/7.png'},
-  { name: 'August', image: '/images/8.png'},
-  { name: 'September', image: '/images/9.png'},
-  { name: 'October', image: '/images/10.png'},
-  { name: 'November', image: '/images/11.png'},
-  { name: 'December', image: '/images/12.png'},
+  { name: 'January', image: './images/1.png'},
+  { name: 'February', image: './images/2.png'},
+  { name: 'March', image: './images/3.png'},
+  { name: 'April', image: './images/4.png'},
+  { name: 'May', image: './images/5.png'},
+  { name: 'June', image: './images/6.png'},
+  { name: 'July', image: './images/7.png'},
+  { name: 'August', image: './images/8.png'},
+  { name: 'September', image: './images/9.png'},
+  { name: 'October', image: './images/10.png'},
+  { name: 'November', image: './images/11.png'},
+  { name: 'December', image: './images/12.png'},
 ];
 
 const FlipCard = ({ month, image }) => {
